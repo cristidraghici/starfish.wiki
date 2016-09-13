@@ -2,6 +2,11 @@ The wiki currently contains guidlines and ideas for the Starfish Framework Refac
 
 # Coding
 - 4 dots instead of tabs;
+- use try/catch structure for avoiding fatal errors;
+
+# Important
+- keep in mind validation for in and out data;
+- keep in mind the error system;
 
 # Tools
 - integrates composer;
