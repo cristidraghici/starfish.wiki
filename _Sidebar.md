@@ -1,3 +1,4 @@
 - [Welcome](./Home)
 - [Objects](./Objects)
 - [Routing](./Routing)
+- [Configuration](./Configuration)
