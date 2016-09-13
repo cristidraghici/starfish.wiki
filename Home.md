@@ -9,6 +9,7 @@ The wiki currently contains guidlines and ideas for the Starfish Framework Refac
   - used for creating the translations
   - building the "One-file-app"
   - creating the base of an application
+- includes a migrations/seeds system for updating the application
 
 # Problems to solve
 - proxy for maps;
