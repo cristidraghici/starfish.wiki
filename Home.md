@@ -36,6 +36,7 @@ The wiki currently contains guidlines and ideas for the Starfish Framework Refac
 - https://en.wikipedia.org/wiki/SOLID_%28object-oriented_design%29 (SOLID - medium to large projects, MVC - small and medium projects)
 - https://github.com/peej/tonic
 - https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm
+- http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod
 
 # Kind regards
 Thank you for the ideas and support provided in the Zend developers group on linkedin.
