@@ -26,7 +26,7 @@ The wiki currently contains guidlines and ideas for the Starfish Framework Refac
 - create the framework in a namespace, accessible by running the starfish() command, which could be changed in the configuration of the app;
 - include a solution for automated testing;
 - create an easy to use documentation page, with code description and code samples;
-- preconfiguration for registry, groups, authentication system;
+- preconfiguration for registry, groups, authentication system (authentication will have a loginas button);
 - starfish() will continue to act as a registry/service locator and this will be the main idea for the project;
 - create a *sandbox* environment when debug is active
 - create API wrappers for existing services: stripe, sms sender (twillio) etc
