@@ -7,6 +7,7 @@ The wiki currently contains guidlines and ideas for the Starfish Framework Refac
 # Important
 - keep in mind validation for in and out data;
 - keep in mind the error system;
+- keep in mind the localization of errors;
 
 # Tools
 - integrates composer;
