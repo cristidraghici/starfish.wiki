@@ -31,3 +31,5 @@ The wiki currently contains guidlines and ideas for the Starfish Framework Refac
 - https://github.com/peej/tonic
 - https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm
 
+# Kind regards
+Thank you for the ideas and support provided in the Zend developers group on linkedin.
