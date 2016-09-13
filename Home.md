@@ -13,3 +13,21 @@ The wiki currently contains guidlines and ideas for the Starfish Framework Refac
 
 # Problems to solve
 - proxy for maps;
+- keep in mind accessibility, make it as friendly as possible for new coders;
+
+# Ideas
+- make all the commands chainable;
+- create the framework in a namespace, accessible by running the starfish() command, which could be changed in the configuration of the app;
+- include a solution for automated testing;
+- create an easy to use documentation page, with code description and code samples;
+- preconfiguration for registry, groups, authentication system;
+- starfish() will continue to act as a registry/service locator and this will be the main idea for the project;
+
+# Basic idea for the apps
+- Starfish will create a JSON api which will be used by another section which could be build using Starfish or something else.
+
+# Interesting articles to take into consideration
+- https://en.wikipedia.org/wiki/SOLID_%28object-oriented_design%29 (SOLID - medium to large projects, MVC - small and medium projects)
+- https://github.com/peej/tonic
+- https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm
+
