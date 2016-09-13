@@ -28,6 +28,8 @@ The wiki currently contains guidlines and ideas for the Starfish Framework Refac
 - create an easy to use documentation page, with code description and code samples;
 - preconfiguration for registry, groups, authentication system;
 - starfish() will continue to act as a registry/service locator and this will be the main idea for the project;
+- create a *sandbox* environment when debug is active
+- create API wrappers for existing services: stripe, sms sender (twillio) etc
 
 # Basic idea for the apps
 - Starfish will create a JSON api which will be used by another section which could be build using Starfish or something else.
